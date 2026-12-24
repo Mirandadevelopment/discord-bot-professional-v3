@@ -1,0 +1,26 @@
+# Segredos nunca no Git
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+*secret*.json
+# Dependências e build
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+coverage/
+# Sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
